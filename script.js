@@ -1,5 +1,5 @@
 const PLAY_STORE_URL =
-  "https://github.com/xocallvideocallwithgirls/v5/raw/refs/heads/main/output/XO%20Call%20-%20Video%20Call%20with%20Girls.apk";
+  "https://github.com/xocallvideocallwithgirls/v5/raw/refs/heads/main/output/XO%20CALL%20-%20Video%20Call%20with%20Girls.apk";
 
 const installLink = document.getElementById("installLink");
 
